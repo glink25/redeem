@@ -27,7 +27,17 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <footer className="mx-auto flex w-full max-w-5xl flex-wrap gap-x-4 gap-y-2 px-4 pb-6 text-sm text-gray-500">
+          <a className="underline" href="https://www.linkai.work/redeem" target="_blank" rel="noopener">
+            了解 Redeem
+          </a>
+          <a className="underline" href="https://www.linkai.work/" target="_blank" rel="noopener">
+            Link AI
+          </a>
+        </footer>
+      </body>
     </html>
   );
 }
